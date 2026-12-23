@@ -1,0 +1,37 @@
+.larg{max-width:1120px;margin:0 auto}
+section{padding:clamp(60px,8vw,104px) clamp(20px,5vw,64px)}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);margin-bottom:32px;max-width:16ch}
+.capa{display:grid;grid-template-columns:minmax(0,1fr) min(52vw,calc(100svh - 72px));grid-template-rows:1fr auto;column-gap:clamp(32px,5vw,80px);min-height:100svh;padding-block:36px;align-items:center}
+.capa .quadro{grid-column:2;grid-row:1/3}
+.capa-t{align-self:end;justify-self:end;width:min(100%,470px)}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:26px;font-weight:700;font-size:1.1rem}
+.id .marca{width:84px}
+h1{font-size:clamp(2.6rem,4.9vw,4.4rem)}h1 em{display:block}
+.sub{margin-top:14px;font-size:1.08rem}
+.links{display:grid;gap:12px;justify-self:end;width:min(100%,470px);margin-top:28px;align-self:start}
+.duplo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duplo a{display:flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;font-weight:700;text-decoration:none;background:rgba(255,255,255,.72);transition:background .3s}
+.duplo a:hover{background:#fff}
+.sel{list-style:none;padding:14px 0 0;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;font-size:.95rem;line-height:1.35}
+.sel strong{display:block;font-size:1.35rem;font-weight:800;letter-spacing:-.03em}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cg a{text-decoration:none;overflow:hidden;display:block}
+.cg img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .9s var(--ease)}
+.cg a:hover img{transform:scale(1.03)}
+.cg span{position:relative;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:15px 2px;font-weight:750;font-size:1.1rem;background:var(--grafite)}
+.cg .ic{color:var(--led)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+blockquote{border:2px solid var(--tinta);background:#fff;padding:26px}
+blockquote p{margin:12px 0 14px}
+blockquote footer.q{all:unset;font-weight:800}
+.bts{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+@media (max-width:760px){
+ .capa{display:block;min-height:0;padding-block:24px 44px}
+ .capa-t,.links{width:auto;justify-self:stretch}
+ .id{justify-content:center;gap:12px;margin-bottom:14px}.id .marca{width:62px}
+ .capa h1{text-align:center;font-size:clamp(2.2rem,10.4vw,3.1rem)}.sub{text-align:center;margin:8px 0 18px;font-size:1rem}
+ .links{margin-top:18px}
+ .cg{grid-template-columns:1fr 1fr;gap:10px}.fg{grid-template-columns:1fr}
+ .bts .b{flex:1 1 100%}
+}
+@media (max-width:760px){blockquote{padding:22px 18px}}
